@@ -1,0 +1,9 @@
+node_modules/
+.env
+.env.local
+lessons/*/structure.json
+lessons/*/content.json
+lessons/*/assets/
+lessons/*/lesson.html
+!lessons/*/brief.yaml
+.DS_Store

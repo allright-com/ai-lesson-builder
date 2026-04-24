@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "slides": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote@latest",
+        "https://mcp.slides.com/",
+        "--header",
+        "Authorization: Bearer {{token}}"
+      ]
+    }
+  }
+}
